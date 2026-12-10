@@ -127,6 +127,10 @@ export default function Clients() {
                     alignItems: 'center',
                     justifyContent: 'center',
                     margin: '0 auto 14px',
+                    fontFamily: 'Space Grotesk',
+                    fontWeight: 700,
+                    fontSize: 'clamp(12px, 2vw, 14px)',
+                    color: i % 2 === 0 ? '#0969E8' : '#008C86',
                     padding: '6px',
                     overflow: 'hidden',
                   }}
@@ -134,16 +138,7 @@ export default function Clients() {
                   {'logo' in c ? (
                     <img src={c.logo} alt={c.name} style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
                   ) : (
-                    <span
-                      style={{
-                        fontFamily: 'Space Grotesk',
-                        fontWeight: 700,
-                        fontSize: 'clamp(12px, 2vw, 14px)',
-                        color: i % 2 === 0 ? '#0969E8' : '#008C86',
-                      }}
-                    >
-                      {c.name.charAt(0)}
-                    </span>
+                    c.name.charAt(0)
                   )}
                 </div>
                 <h3 style={{ fontFamily: 'Satoshi', fontWeight: 700, fontSize: 'clamp(12px, 2vw, 14px)', color: '#111827', marginBottom: '5px', lineHeight: 1.3 }}>
