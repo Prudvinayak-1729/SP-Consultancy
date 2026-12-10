@@ -138,7 +138,7 @@ export default function Clients() {
                   {'logo' in c ? (
                     <img src={c.logo} alt={c.name} style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
                   ) : (
-                    c.name.charAt(0)
+                    <span>{c.name.charAt(0)}</span>
                   )}
                 </div>
                 <h3 style={{ fontFamily: 'Satoshi', fontWeight: 700, fontSize: 'clamp(12px, 2vw, 14px)', color: '#111827', marginBottom: '5px', lineHeight: 1.3 }}>
