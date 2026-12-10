@@ -12,6 +12,9 @@ import amneal from '/assets/img/Amneal1.jpg'
 import piHealth from '/assets/img/Pi Health science.png'
 import zenotech from '/assets/img/Zenotech.png'
 import sunpharma from '/assets/img/Sunpharma.jpg'
+import schiebel from '/assets/img/schiebel.png'
+import jampPharma from '/assets/img/jamp pharama.png'
+import ultratech from '/assets/img/ultratech.png'
 
 const stats = [
   { number: '2022', label: 'Founded', suffix: '' },
@@ -126,6 +129,9 @@ const clients = [
   { name: 'PI Health Sciences Ltd', logo: piHealth },
   { name: 'Zenotech', logo: zenotech },
   { name: 'Sun Pharma', logo: sunpharma },
+  { name: 'Schiebel', logo: schiebel },
+  { name: 'JAMP Pharma', logo: jampPharma },
+  { name: 'UltraTech Cement', logo: ultratech },
 ]
 
 export default function Home() {

@@ -1,6 +1,9 @@
 
 import { Star, Quote } from 'lucide-react'
 import SEO from '../components/SEO'
+import schiebel from '/assets/img/schiebel.png'
+import jampPharma from '/assets/img/jamp pharama.png'
+import ultratech from '/assets/img/ultratech.png'
 
 const clients = [
   { name: 'Hetero Drugs', sector: 'Generics Manufacturing', city: 'Hyderabad' },
@@ -15,6 +18,9 @@ const clients = [
   { name: 'Natco Pharma', sector: 'Oncology Formulations', city: 'Hyderabad' },
   { name: 'Concord Biotech', sector: 'Fermentation Products', city: 'Ahmedabad' },
   { name: 'Piramal Pharma', sector: 'CDMO Services', city: 'Mumbai' },
+  { name: 'Schiebel', sector: 'Engineering & Technology', city: 'Austria', logo: schiebel },
+  { name: 'JAMP Pharma', sector: 'Generic Pharmaceuticals', city: 'Canada', logo: jampPharma },
+  { name: 'UltraTech Cement', sector: 'Cement & Building Materials', city: 'Mumbai', logo: ultratech },
 ]
 
 const testimonials = [
@@ -125,9 +131,15 @@ export default function Clients() {
                     fontWeight: 700,
                     fontSize: 'clamp(12px, 2vw, 14px)',
                     color: i % 2 === 0 ? '#0969E8' : '#008C86',
+                    padding: '6px',
+                    overflow: 'hidden',
                   }}
                 >
-                  {c.name.charAt(0)}
+                  {'logo' in c ? (
+                    <img src={c.logo} alt={c.name} style={{ width: '100%', height: '100%', objectFit: 'contain' }} />
+                  ) : (
+                    c.name.charAt(0)
+                  )}
                 </div>
                 <h3 style={{ fontFamily: 'Satoshi', fontWeight: 700, fontSize: 'clamp(12px, 2vw, 14px)', color: '#111827', marginBottom: '5px', lineHeight: 1.3 }}>
                   {c.name}
