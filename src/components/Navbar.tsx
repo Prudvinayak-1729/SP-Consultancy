@@ -12,6 +12,7 @@ const navLinks = [
   { label: 'IT Services', path: '/it-services' },
   { label: 'Industries', path: '/industries' },
   { label: 'Projects Delivered', path: '/projects' },
+  { label: 'News & Events', path: '/news-and-events' },
   { label: 'Quality', path: '/quality' },
   { label: 'Technology', path: '/technology' },
   { label: 'Insights', path: '/insights' },

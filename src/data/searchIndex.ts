@@ -22,6 +22,16 @@ export const searchIndex: SearchResult[] = [
     priority: 10
   },
   {
+    id: 'news-invest-telangana',
+    title: 'Invest Telangana Global Summit 2026',
+    section: 'News & Events',
+    description: 'SP Consultancies participated in the Invest Telangana Global Summit 2026 at Bharat Future City, Hyderabad.',
+    keywords: ['news', 'events', 'Invest Telangana', 'Global Summit', 'Bharat Future City', 'Hyderabad'],
+    page: 'News & Events',
+    path: '/news-and-events',
+    priority: 9
+  },
+  {
     id: 'home-cqv',
     title: 'CQV Specialists',
     section: 'Home',
