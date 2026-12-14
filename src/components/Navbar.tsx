@@ -91,28 +91,31 @@ export default function Navbar() {
           boxShadow: scrolled ? '0 4px 20px rgba(0,0,0,0.06)' : 'none',
         }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 flex items-center justify-between h-14 sm:h-16 md:h-20">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 flex items-center justify-between h-14 sm:h-16 md:h-20">
           {/* Logo */}
           <Link
             to="/"
-            className="flex items-center gap-2.5 sm:gap-3 flex-shrink-0"
+            className="flex items-center gap-2 sm:gap-3 flex-shrink-0 min-w-0"
             style={{ textDecoration: 'none' }}
           >
             <img
               src={logo}
               alt="Sneha and Prahar Consultancy Services Logo"
+              className="navbar-logo"
               style={{
-                width: 'clamp(32px, 4vw, 48px)',
-                height: 'auto',
+                width: '32px',
+                height: '36px',
                 display: 'block',
+                objectFit: 'contain',
+                flexShrink: 0,
               }}
             />
-            <div className="flex flex-col" style={{ whiteSpace: 'nowrap' }}>
+            <div className="flex flex-col min-w-0" style={{ whiteSpace: 'nowrap' }}>
               <span
                 className="font-bold leading-none"
                 style={{
                   fontFamily: 'Satoshi, sans-serif',
-                  fontSize: 'clamp(12px, 1.6vw, 17px)',
+                  fontSize: 'clamp(10px, 1.35vw, 17px)',
                   letterSpacing: '0.01em',
                   textTransform: 'uppercase',
                   color: '#008B8B',
@@ -121,7 +124,7 @@ export default function Navbar() {
                 Sneha &amp; Prahar
               </span>
               <span
-                className="leading-none mt-0.5 text-[9px] sm:text-[11px]"
+                className="leading-none mt-0.5 text-[7px] sm:text-[11px]"
                 style={{
                   fontFamily: 'Space Grotesk, sans-serif',
                   letterSpacing: '0.12em',

@@ -481,6 +481,11 @@ body {
 }
 
 @media (max-width: 640px) {
+  .navbar-logo {
+    width: 24px !important;
+    height: 34px !important;
+  }
+
   .section-heading {
     font-size: clamp(20px, 6vw, 28px) !important;
   }

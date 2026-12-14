@@ -61,15 +61,18 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 py-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8" style={{ width: '100%' }}>
         {/* Brand column */}
         <div className="lg:col-span-3" style={{ minWidth: 0 }}>
-          <div className="flex items-center gap-3 mb-5">
+          <div className="flex items-center gap-2.5 sm:gap-3 mb-5">
             <img
               src={logo}
               alt="Sneha and Prahar Consultancy Services Logo"
               style={{
-                width: 'clamp(33px, 5.05vw, 91px)',
+                width: 'clamp(28px, 5vw, 91px)',
                 height: 'auto',
                 display: 'block',
                 maxWidth: '91px',
+                maxHeight: '56px',
+                objectFit: 'contain',
+                flexShrink: 0,
               }}
             />
             <div>
