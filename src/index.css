@@ -820,6 +820,38 @@ img {
   font-family: 'Inter', system-ui, sans-serif;
 }
 
+.ultratech-case-story .section-label {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+}
+
+.ultratech-case-story .case-story-block h2,
+.ultratech-case-story .ultratech-case-enquiry h2 {
+  font-family: 'Satoshi', system-ui, sans-serif;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  width: fit-content;
+  background: linear-gradient(135deg, #0969E8 0%, #008C86 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.ultratech-case-story .case-story-block p,
+.ultratech-case-story .ultratech-case-enquiry p,
+.ultratech-case-story .case-story-quote p,
+.ultratech-case-story .case-story-step p,
+.ultratech-case-story .case-story-aside dd {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: clamp(14px, 2.5vw, 18px);
+  line-height: 1.75;
+  color: #475569;
+}
+
 .ultratech-case-story {
   padding-top: 56px;
   padding-bottom: 72px;
