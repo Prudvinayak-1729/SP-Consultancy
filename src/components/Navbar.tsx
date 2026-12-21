@@ -16,6 +16,7 @@ const navLinks = [
   { label: 'Quality', path: '/quality' },
   { label: 'Technology', path: '/technology' },
   { label: 'Insights', path: '/insights' },
+  { label: 'Case Study', path: '/projects/ultratech-water-reservoir-cleaning' },
 ]
 
 const itServicesLinks = [
@@ -91,26 +92,26 @@ export default function Navbar() {
           boxShadow: scrolled ? '0 4px 20px rgba(0,0,0,0.06)' : 'none',
         }}
       >
-        <div className="max-w-7xl mx-auto px-3 sm:px-6 flex items-center justify-between h-14 sm:h-16 md:h-20">
+        <div className="w-full max-w-[1440px] mx-auto px-3 sm:px-6 flex items-center justify-between h-14 sm:h-16 md:h-20">
           {/* Logo */}
           <Link
             to="/"
             className="flex items-center gap-2 sm:gap-3 flex-shrink-0 min-w-0"
-            style={{ textDecoration: 'none' }}
+            style={{ textDecoration: 'none', transform: 'translateX(-14px)' }}
           >
             <img
               src={logo}
               alt="Sneha and Prahar Consultancy Services Logo"
               className="navbar-logo"
               style={{
-                width: '32px',
-                height: '36px',
+                width: '52px',
+                height: '58px',
                 display: 'block',
                 objectFit: 'contain',
                 flexShrink: 0,
               }}
             />
-            <div className="flex flex-col min-w-0" style={{ whiteSpace: 'nowrap' }}>
+            <div className="flex flex-col min-w-0" style={{ whiteSpace: 'nowrap', transform: 'translateX(-4px)' }}>
               <span
                 className="font-bold leading-none"
                 style={{
@@ -158,7 +159,7 @@ export default function Navbar() {
               </Link>
             </nav>
           ) : (
-            <nav className="hidden lg:flex flex-1 justify-center items-center gap-3 xl:gap-5 ml-4">
+            <nav className="hidden lg:flex flex-1 justify-center items-center gap-3 xl:gap-5 ml-3">
               {navLinks.map(link => (
                 <Link
                   key={link.path}

@@ -16,6 +16,7 @@ import ITServices from './pages/ITServices'
 import SearchPage from './pages/Search'
 import PrivacyPolicy from './pages/PrivacyPolicy'
 import NewsAndEvents from './pages/NewsAndEvents'
+import UltraTechCaseStudy from './pages/UltraTechCaseStudy'
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -48,6 +49,7 @@ function Layout() {
           <Route path="/about" element={<About />} />
           <Route path="/industries" element={<Industries />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="/projects/ultratech-water-reservoir-cleaning" element={<UltraTechCaseStudy />} />
           <Route path="/news-and-events" element={<NewsAndEvents />} />
           <Route path="/clients" element={<Clients />} />
           <Route path="/quality" element={<Quality />} />
