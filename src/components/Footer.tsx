@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link, useLocation } from 'react-router-dom'
 import { Phone, Mail, MapPin, ArrowRight } from 'lucide-react'
 import logo from '/assets/img/SPC Logo.png'
 
@@ -28,6 +28,9 @@ const company = [
 ]
 
 export default function Footer() {
+  const { pathname } = useLocation()
+  const isCaseStudyPage = pathname === '/projects/ultratech-water-reservoir-cleaning'
+
   return (
     <footer style={{ background: '#FFFFFF', borderTop: '1px solid rgba(0,0,0,0.08)' }}>
       {/* Top CTA band */}
@@ -55,13 +58,15 @@ export default function Footer() {
             </h3>
           </div>
           <div className="flex flex-wrap items-center justify-center md:justify-end gap-3 flex-shrink-0">
-            <Link
-              to="/projects/ultratech-water-reservoir-cleaning"
-              className="btn-primary"
-              style={{ padding: 'clamp(12px, 2vw, 16px) clamp(28px, 4vw, 36px)', fontSize: 'clamp(13px, 2vw, 15px)' }}
-            >
-              Case Studies <ArrowRight size={16} />
-            </Link>
+            {!isCaseStudyPage && (
+              <Link
+                to="/projects/ultratech-water-reservoir-cleaning"
+                className="btn-primary"
+                style={{ padding: 'clamp(12px, 2vw, 16px) clamp(28px, 4vw, 36px)', fontSize: 'clamp(13px, 2vw, 15px)' }}
+              >
+                Case Studies <ArrowRight size={16} />
+              </Link>
+            )}
             <Link
               to="/contact"
               className="btn-primary"
