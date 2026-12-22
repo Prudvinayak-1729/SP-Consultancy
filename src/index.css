@@ -829,7 +829,7 @@ img {
 .ultratech-case-story .case-story-block h2,
 .ultratech-case-story .ultratech-case-enquiry h2 {
   font-family: 'Satoshi', system-ui, sans-serif;
-  font-size: clamp(28px, 3vw, 38px);
+  font-size: clamp(26px, 2.6vw, 34px);
   font-weight: 700;
   line-height: 1.08;
   letter-spacing: -0.02em;
