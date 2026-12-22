@@ -291,8 +291,8 @@ export default function Home() {
               className="flex flex-col sm:flex-row gap-3 sm:gap-4 animate-fadeUp w-full"
               style={{ animationDelay: '0.5s', opacity: 0, marginTop: '28px' }}
             >
-              <Link to="/projects" className="btn-primary w-full sm:w-auto" style={{ fontSize: 'clamp(13px, 2vw, 15px)', padding: 'clamp(12px, 2vw, 16px) clamp(20px, 4vw, 36px)', maxWidth: '340px', margin: '0 auto sm:0' }}>
-                View Projects <ArrowRight size={16} />
+              <Link to="/projects/ultratech-water-reservoir-cleaning" className="btn-primary w-full sm:w-auto" style={{ fontSize: 'clamp(13px, 2vw, 15px)', padding: 'clamp(12px, 2vw, 16px) clamp(20px, 4vw, 36px)', maxWidth: '340px', margin: '0 auto sm:0' }}>
+                View Case Study <ArrowRight size={16} />
               </Link>
               <Link to="/industries" className="btn-secondary w-full sm:w-auto" style={{ fontSize: 'clamp(13px, 2vw, 15px)', padding: 'clamp(12px, 2vw, 16px) clamp(20px, 4vw, 36px)', maxWidth: '340px', margin: '0 auto sm:0' }}>
                 Explore Industries <ChevronRight size={16} />

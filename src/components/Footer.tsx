@@ -3,16 +3,23 @@ import { Phone, Mail, MapPin, ArrowRight } from 'lucide-react'
 import logo from '/assets/img/SPC Logo.png'
 
 const projectCategories = [
-  'CSV & Validation', 'Facility Audit Readiness', 'Cleanroom Engineering', 'Engineering Consultancy',
-  'HVAC Systems Design', 'Utility Engineering', 'Equipment Qualification',
-  'Water Systems (WFI/PW)', 'Automation & BMS', 'Shutdown Services',
+  'CSV & Validation',
+  'Facility Audit Readiness',
+  'Cleanroom Engineering',
+  'Engineering Consultancy',
+  'HVAC Systems Design',
+  'Utility Engineering',
+  'Equipment Qualification',
+  'Water Systems (WFI/PW)',
+  'Automation & BMS',
+  'Shutdown Services',
 ]
 
 const company = [
   { label: 'About Us', path: '/about' },
   { label: 'IT Services (AI & Cloud)', path: '/it-services' },
   { label: 'Industries', path: '/industries' },
-  { label: 'Projects', path: '/projects' },
+  { label: 'Case Studies', path: '/projects/ultratech-water-reservoir-cleaning' },
   { label: 'Quality & Compliance', path: '/quality' },
   { label: 'Technology', path: '/technology' },
   { label: 'Insights', path: '/insights' },
@@ -47,13 +54,22 @@ export default function Footer() {
               <span className="gradient-text">pharmaceutical facility.</span>
             </h3>
           </div>
-          <Link
-            to="/contact"
-            className="btn-primary flex-shrink-0"
-            style={{ padding: 'clamp(12px, 2vw, 16px) clamp(28px, 4vw, 36px)', fontSize: 'clamp(13px, 2vw, 15px)' }}
-          >
-            Get In Touch <ArrowRight size={16} />
-          </Link>
+          <div className="flex flex-wrap items-center justify-center md:justify-end gap-3 flex-shrink-0">
+            <Link
+              to="/projects/ultratech-water-reservoir-cleaning"
+              className="btn-primary"
+              style={{ padding: 'clamp(12px, 2vw, 16px) clamp(28px, 4vw, 36px)', fontSize: 'clamp(13px, 2vw, 15px)' }}
+            >
+              Case Studies <ArrowRight size={16} />
+            </Link>
+            <Link
+              to="/contact"
+              className="btn-primary"
+              style={{ padding: 'clamp(12px, 2vw, 16px) clamp(28px, 4vw, 36px)', fontSize: 'clamp(13px, 2vw, 15px)' }}
+            >
+              Get In Touch <ArrowRight size={16} />
+            </Link>
+          </div>
         </div>
       </div>
 
@@ -104,13 +120,13 @@ export default function Footer() {
               marginBottom: '20px',
             }}
           >
-            Our Projects
+            Projects Delivered
           </h4>
           <ul className="flex flex-col gap-3">
             {projectCategories.map(s => (
               <li key={s}>
                 <Link
-                  to="/projects"
+                  to={`/projects/ultratech-water-reservoir-cleaning?category=${encodeURIComponent(s)}#project-delivered`}
                   style={{
                     fontFamily: 'Inter',
                     fontSize: 'clamp(12px, 2vw, 14px)',

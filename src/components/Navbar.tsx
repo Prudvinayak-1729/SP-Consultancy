@@ -11,7 +11,6 @@ const navLinks = [
   { label: 'Pharma Services', path: '/services' },
   { label: 'IT Services', path: '/it-services' },
   { label: 'Industries', path: '/industries' },
-  { label: 'Projects Delivered', path: '/projects' },
   { label: 'News & Events', path: '/news-and-events' },
   { label: 'Quality', path: '/quality' },
   { label: 'Technology', path: '/technology' },
@@ -164,7 +163,7 @@ export default function Navbar() {
                 <Link
                   key={link.path}
                   to={link.path}
-                  className={`nav-link text-xs xl:text-sm ${pathname === link.path ? 'active font-semibold text-blue-600' : 'text-gray-700'}`}
+                  className={`nav-link text-xs xl:text-sm ${pathname === link.path.split('#')[0] ? 'active font-semibold text-blue-600' : 'text-gray-700'}`}
                   style={{ whiteSpace: 'nowrap', flexShrink: 0 }}
                 >
                   {link.label}
@@ -273,7 +272,7 @@ export default function Navbar() {
                   className="py-3 border-b border-gray-100 flex items-center justify-between text-base sm:text-lg font-bold"
                   style={{
                     fontFamily: 'Satoshi, sans-serif',
-                    color: pathname === link.path ? '#0969E8' : '#0B2545',
+                    color: pathname === link.path.split('#')[0] ? '#0969E8' : '#0B2545',
                   }}
                 >
                   <span>{link.label}</span>
