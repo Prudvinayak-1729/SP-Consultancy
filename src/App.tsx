@@ -5,7 +5,6 @@ import Footer from './components/Footer'
 import Home from './pages/Home'
 import About from './pages/About'
 import Industries from './pages/Industries'
-import Projects from './pages/Projects'
 import Clients from './pages/Clients'
 import Quality from './pages/Quality'
 import Technology from './pages/Technology'
@@ -19,8 +18,16 @@ import NewsAndEvents from './pages/NewsAndEvents'
 import UltraTechCaseStudy from './pages/UltraTechCaseStudy'
 
 function ScrollToTop() {
-  const { pathname } = useLocation()
-  useEffect(() => { window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior }) }, [pathname])
+  const { pathname, hash, search } = useLocation()
+  useEffect(() => {
+    if (hash) {
+      window.setTimeout(() => {
+        document.querySelector(hash)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+      }, 100)
+      return
+    }
+    window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
+  }, [pathname, hash, search])
   return null
 }
 
@@ -48,7 +55,6 @@ function Layout() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/industries" element={<Industries />} />
-          <Route path="/projects" element={<Projects />} />
           <Route path="/projects/ultratech-water-reservoir-cleaning" element={<UltraTechCaseStudy />} />
           <Route path="/news-and-events" element={<NewsAndEvents />} />
           <Route path="/clients" element={<Clients />} />

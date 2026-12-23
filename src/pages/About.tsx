@@ -97,7 +97,7 @@ export default function About() {
               </p>
             </div>
             <div className="flex gap-3 sm:gap-4 flex-wrap">
-              <Link to="/projects" className="btn-primary">View Projects <ArrowRight size={15} /></Link>
+              <Link to="/projects/ultratech-water-reservoir-cleaning" className="btn-primary">View Case Study <ArrowRight size={15} /></Link>
               <Link to="/contact" className="btn-secondary">Contact Us</Link>
             </div>
           </div>

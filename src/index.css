@@ -903,6 +903,125 @@ img {
   box-shadow: 0 14px 40px rgba(11,37,69,0.06);
 }
 
+.ultratech-delivered-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.ultratech-delivered-grid div {
+  min-width: 0;
+  padding: 16px 18px;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 12px;
+  background: #F8FAFC;
+}
+
+.ultratech-delivered-grid dt {
+  margin-bottom: 5px;
+  color: #64748B;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ultratech-delivered-grid dd {
+  color: #334155;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.ultratech-delivered-projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.ultratech-delivered-project {
+  padding: 20px;
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 14px;
+  background: #F8FAFC;
+}
+
+.ultratech-delivered-project-image {
+  width: calc(100% + 40px);
+  height: 220px;
+  margin: -20px -20px 18px;
+  border-radius: 14px 14px 0 0;
+  object-fit: cover;
+  display: block;
+}
+
+.ultratech-delivered-project h3 {
+  margin: 10px 0 14px;
+  color: #111827;
+  font-family: 'Satoshi', system-ui, sans-serif;
+  font-size: 20px;
+  line-height: 1.25;
+}
+
+.ultratech-delivered-project dl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 14px;
+  margin-bottom: 14px;
+}
+
+.ultratech-delivered-project dt {
+  color: #64748B;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.ultratech-delivered-project dd {
+  margin: 0;
+  color: #334155;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.ultratech-delivered-project-scope {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.ultratech-delivered-project-scope span {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(0,87,255,0.08);
+  color: #475569;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 11px;
+}
+
+.case-study-field {
+  color: #64748B;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+article dd {
+  margin-left: 0;
+  color: #334155;
+  line-height: 1.5;
+}
+
 .ultratech-case-contact {
   border-radius: 8px;
   font-size: 13px;
@@ -1259,6 +1378,15 @@ img {
 
 @media (max-width: 600px) {
   .case-story-comparison {
+    grid-template-columns: 1fr;
+  }
+
+  .ultratech-delivered-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ultratech-delivered-projects,
+  .ultratech-delivered-project dl {
     grid-template-columns: 1fr;
   }
 
